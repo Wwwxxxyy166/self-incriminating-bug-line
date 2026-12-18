@@ -1,6 +1,7 @@
 import os
 
 # Filed, unknowingly, by the only person who could have caused it.
+# The button works perfectly; the reporter keeps pressing it anyway.
 ENTRY = """[BUG] Clicking 'Delete all files' deletes all my files — this button I keep clicking is a serious design flaw"""
 LIMIT = 200
 
